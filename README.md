@@ -54,7 +54,7 @@ For the history of changes to these, see [the Changelog](./CHANGELOG.md) or the 
 
 **Offensive action:** Existing in a body which isn't yet adult.
 
-> This definition of “adult” is a body which has not yet aged 18 years.
+> This definition of “adult” is a body which has aged at least 18 years.
 
 ### Examples
 - Engaging in Constellation of Kyndness chats before your body's 18th birthday
