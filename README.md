@@ -77,3 +77,15 @@ For the history of changes to these, see [the Changelog](./CHANGELOG.md) or the 
 - Misanthropy
 - Nazism
 - Fascism
+
+### Specifics
+In addition to individual users exhibiting this behavior, this also means that **links to websites which encourage this behavior are disallowed** (including any links which effectively let users see that website differently, like `fixupx`). This includes, but isn't limited to:
+- Truth Social 
+- 𝕏
+- Gab
+- Parler
+- Gettr
+- Rumble
+
+Screenshots of these websites are fine. Community members are encouraged to censor the usernames & profile photos.
+
