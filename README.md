@@ -47,6 +47,7 @@ For the history of changes to these, see [the Changelog](./CHANGELOG.md) or the 
 - Unduly harassing a community member
 - Bringing up topics with no desire to discuss them when questioned
 - Behavior noted in emotional abuse identification
+- Calls for death (Saying someone should be murdered, commit suicide, etc.)
 
 
 
